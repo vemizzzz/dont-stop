@@ -1,0 +1,58 @@
+{
+  "versions": [
+    {
+      "version": "1.1",
+      "date": "2026-12-24",
+      "title": "Ride with friends",
+      "notes": [
+        "Open a room, send the code, ride together with up to 7 friends",
+        "Headlight with a real low beam and a high beam that reaches far",
+        "Grass, wheat and rapeseed grow in smoothly",
+        "Needs Windows 10 or 11 and a graphics card with DirectX 12"
+      ],
+      "size": 2633495956,
+      "installed": 3275327474,
+      "table": "065a4120b6c0899f367e1da63ec54ae1502d1228c57fbb1ec0266509aa903950",
+      "page": null,
+      "parts": [
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part1",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part2",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part3",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part4",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part5",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part6",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part7",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part8",
+          "size": 211285396
+        }
+      ]
+    }
+  ],
+  "launcher": {
+    "version": "1.1.0",
+    "url": "https://github.com/vemizzzz/dont-stop/releases/download/launcher/DONT-STOP-Launcher.exe",
+    "sha256": "dcfb4a4c777481c29c7d50a976823139a073bbb0a858cc19d9e5d9584c8dd313"
+  }
+}
