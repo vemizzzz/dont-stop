@@ -1,0 +1,274 @@
+DON'T STOP - licences and credits
+=================================
+
+This is a free fan project. It is not for sale, carries no advertising and has no link to any vehicle maker.
+All names of vehicles, places and shops in the game are made up; logos and lettering were removed from the models.
+
+PLEASE NOTE: two motorcycles are licensed for NON-COMMERCIAL use only (see part 1). Because of them this whole
+package may be passed on only free of charge, with this file, and must not be sold or earn money.
+
+
+1. Motorcycles under Creative Commons BY-NC-SA 4.0
+--------------------------------------------------
+Licence: https://creativecommons.org/licenses/by-nc-sa/4.0/ (name the author, no commercial use, share changes alike)
+
+Isar S 1000
+    based on "BMW S1000 RR" by VTX (Sketchfab: VTX_car)
+    https://sketchfab.com/3d-models/bmw-s1000-rr-1873aed292d6465694119bd81860a0c2
+
+Tenrai 650 R
+    based on "Honda CBR650R" by VTX (Sketchfab: VTX_car)
+    https://sketchfab.com/3d-models/honda-cbr650r-b9ec190f902d4180aa527659af3f5089
+
+Changes: split into moving parts, straightened, scaled, repainted, lettering and logos removed.
+The changed versions of these two models are offered under the same licence, CC BY-NC-SA 4.0.
+
+
+2. Models under Creative Commons Attribution 4.0
+-------------------------------------------------
+Licence: https://creativecommons.org/licenses/by/4.0/
+Changes: reduced, split into moving parts, repainted, logos and lettering removed.
+
+Kagero K 1000 (bike)
+    by Jonrss
+    https://sketchfab.com/3d-models/73eebe213a3043d1a1eb277c8ce05b5f
+Borgo 1098 (bike), presumably from "2008 Ducati 1098R"
+    by brainlesszombie5
+    https://sketchfab.com/3d-models/none-41b7b593d8444730b1256660a236cb3d
+Norrsken SM (bike)
+    by Hari Yojuta (hariroosi30)
+    https://sketchfab.com/3d-models/stark-varg-sm-bab4fe6d066342eeb96611f37c616311
+Kagero K-6 R (bike)
+    by valvetin
+    https://sketchfab.com/3d-models/4af2b6840b8045a5af5e8df8a85f04fa
+Tenrai MX 450 (bike)
+    by Jacobdesigns
+    https://sketchfab.com/3d-models/c80f0e732e844580af412958c9d67315
+Nordkamm EX 450 (bike)
+    by Motocross 3D
+    https://sketchfab.com/3d-models/d4a99a39c0ff48378ba47af8f8b74dea
+Kestrel N-9 (bike, base model)
+    by Jamie Hamel-Smith
+    https://sketchfab.com/3d-models/0897a975845647919728095d117a6255
+Raijin RZ-10 (bike, base model)
+    by Noah
+    https://sketchfab.com/3d-models/ee644039cc634ae88be57e68a83c4aeb
+Tenrai 600 RR (bike, base model)
+    by 3d.tech
+    https://sketchfab.com/3d-models/f1ac66f82029492b9f1cb72e34787b6c
+Oldfield 750 (bike, base model)
+    by james_phan
+    https://sketchfab.com/3d-models/9b7e13eb4cf64ba7892db88a179f591d
+Nordkamm 450 R (bike, base model)
+    by moto man 135
+    https://sketchfab.com/3d-models/15207bdc3a6f47039c85efb7b3ce3f88
+Nordkamm 125 MX (bike, base model)
+    by moto man 135
+    https://sketchfab.com/3d-models/703c2391f70c47bea4f86412c8b4738b
+Classic930
+    by Karol Miklas
+    https://sketchfab.com/3d-models/8568d9d14a994b9cae59499f0dbed21e
+Limousine
+    by Peter_D
+    https://sketchfab.com/3d-models/119c5e10733142b197aa53b86f6aeb04
+HotHatch
+    by Nick Broad
+    https://sketchfab.com/3d-models/8171332b39be45e896a7fdf3c3e66354
+Hatchback97
+    by tiedtke
+    https://sketchfab.com/3d-models/b9604dd71c6546ec842702682019492a
+Supercar
+    by ollitei
+    https://sketchfab.com/3d-models/0a20e49ad5774d778567cb5c3f345786
+Compact, Saloon, Estate, Minivan, OffRoad, Pickup
+    by comrade1280
+    https://sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5
+DeliveryVan, CityBus, Refuse, Recovery, Ambulance, FireEngine
+    by comrade1280
+    https://sketchfab.com/3d-models/8ff2a13f30914932a70c7950cfa58465
+PanelVan
+    by DanielZhabotinsky
+    https://sketchfab.com/3d-models/09d718c9cf72401b8534d265a06a803f
+BoxTruck
+    by DanielZhabotinsky
+    https://sketchfab.com/3d-models/663a0953c038434a918cb85725c88ffa
+Estate16, Police
+    by ANDREO12
+    https://sketchfab.com/3d-models/f946c79a2e534137a5ffd30aa0173566
+CoupeHatch
+    by comrade1280
+    https://sketchfab.com/3d-models/d76ad5a0495443eda24a9052565ef9a8
+SportHatch
+    by savelliy07
+    https://sketchfab.com/3d-models/9a4b0859a3484e2ebfbc9eb54537b5eb
+Hatchback17, Assistance
+    by ArnaudGaidon
+    https://sketchfab.com/3d-models/0fcad8513cc248008fbd6c19d12ebb1f
+CoupeG
+    by theunivers
+    https://sketchfab.com/3d-models/8ea27eedce3543a8834678f8643ee866
+SportSuv, Doctor
+    by David_Holiday
+    https://sketchfab.com/3d-models/9b211d525797457e988c903f67d0b753
+EstateNineties
+    by Tomasoo
+    https://sketchfab.com/3d-models/2f6aea1435bd4ad093146c019c8e0fb6
+WideEstate
+    by yann35561
+    https://sketchfab.com/3d-models/6d4913db79554d89b6cc488aca6b6bbc
+FamilySuv, FireCommand
+    by savelliy07
+    https://sketchfab.com/3d-models/1bd807b75ca744c2b639740ecd7ff6fa
+ElectricSaloon
+    by wintrez
+    https://sketchfab.com/3d-models/3a602469d7874d1397efa67182198705
+Crossover
+    by razor24
+    https://sketchfab.com/3d-models/7674a3bd168a451daf73fc0a33d39589
+SportEstate
+    by sinnik
+    https://sketchfab.com/3d-models/da7dc289aeee4c8590762a1218b1bc6d
+SportSaloon
+    by David_Holiday
+    https://sketchfab.com/3d-models/3be9ac82a47e4639b7d0698e1697feb9
+CompactSuv
+    by Shivshankar1
+    https://sketchfab.com/3d-models/7d1d7fda8e0a445491ddff8634d8de95
+SaloonOhSix
+    by rifdanzz
+    https://sketchfab.com/3d-models/28f0bc2f0083417a8e521150529034d6
+ClassicCoupe
+    by San.Dro
+    https://sketchfab.com/3d-models/4b468dbe4b6d4ca994bc7066b90781e2
+SemiCurtain, SemiReefer, SemiTank, SemiContainer (tractor unit; the trailers are ours)
+    by PusztaiAndras
+    https://sketchfab.com/3d-models/59889032d0ad457c81d7e058c79eedf8
+TankTruck
+    by ezbreneman
+    https://sketchfab.com/3d-models/0bfeafdb2eb94612ad89ea2e794cf249
+HighVan, PoliceVan, RoadGuard
+    by Max-7215
+    https://sketchfab.com/3d-models/f69de1315bb049c8946d57f6006acd73
+RescueBox
+    by GRIP420
+    https://sketchfab.com/3d-models/e6c4858d34f0440394c2aa772ebaca38
+Tractor
+    by sheldon.bean
+    https://sketchfab.com/3d-models/e9e844f2f9364044a181ce8f38a83dc3
+Coach
+    by agungkuncoro
+    https://sketchfab.com/3d-models/1fceed1b3de04398ab2b81be87b7c5e7
+TrackRear
+    by ChevroletSS
+    https://sketchfab.com/3d-models/78d5c47ab2554c2592b7e499179a0792
+MidTen
+    by anar.hesenli1
+    https://sketchfab.com/3d-models/0b5f1acee22b465398891cd3e3929d6a
+GrandSuv
+    by Joses2009
+    https://sketchfab.com/3d-models/b5af1a627724412aafca863feab06095
+BoxOffRoad
+    by David_Holiday
+    https://sketchfab.com/3d-models/ce2d0898a50b4320822cc5bdb12d3f64
+WedgeTen
+    by jkazulyblanco
+    https://sketchfab.com/3d-models/dc5d8c922ada44cc87d4bd4f7d147929
+TractorOld
+    by le0tard
+    https://sketchfab.com/3d-models/278fc1e0516c401eba358d3aa2e55635
+Combine
+    by OwenNielsen
+    https://sketchfab.com/3d-models/9edb72613ddf4a2cafe82cf844824d49
+Sport helmet
+    by VerbeeckTom
+    https://sketchfab.com/3d-models/43e1596b7548478ab4a12ee433cedd5d
+Motocross helmet
+    by csharp122705
+    https://sketchfab.com/3d-models/b9257d77a8ba437b8e4aa2cc1e7eb51e
+Horse, HorseGrey (animal)
+    by BlueMesh
+    https://sketchfab.com/3d-models/725065392aad4b04b7a172f8cd965497
+Cow (animal)
+    by GSCreations
+    https://sketchfab.com/3d-models/f79f2bc987f94c9ead02a36844e7c48b
+Goat (animal)
+    by hendrikReyneke
+    https://sketchfab.com/3d-models/2624ac2ce2364930ba2d5f70eb7aa1ea
+Sheep (animal)
+    by hendrikReyneke
+    https://sketchfab.com/3d-models/67abff7459f34afca11e3effab62c761
+RedDeer, Hind, RoeDeer (animal)
+    by TheCaitasaurus
+    https://sketchfab.com/3d-models/2c30322d4a7445809f4bd88a31da5c15
+Terrier (animal)
+    by FainoDS
+    https://sketchfab.com/3d-models/6ff3ec85501e444db8d0161c0dcfaedb
+Shepherd (animal)
+    by MMKH
+    https://sketchfab.com/3d-models/ddc43d4a100b4bc18598eb2df839a409
+Cat (animal)
+    by lilyjoyhanna
+    https://sketchfab.com/3d-models/28d33c1592e14d8b895d36a1e0dfaa5d
+Hare (animal)
+    by Dakota.Hinkle
+    https://sketchfab.com/3d-models/073eef14ae3c4d06808498c3ba895e67
+Rat (animal)
+    by Jean-Christophe Seki
+    https://sketchfab.com/3d-models/b2737ba987794081bfb9cebc6aa6b55e
+Squirrel (animal)
+    by daniel packard
+    https://sketchfab.com/3d-models/638b297a82fa42678e29d49268cfdafe
+Crow (animal)
+    by zixisun02
+    https://sketchfab.com/3d-models/45a169ef98804f06a9b7a4af1a04d6f9
+Hen (animal)
+    by pooiloui2
+    https://sketchfab.com/3d-models/98830a78e8c54354a7fbe5ca8346fbf9
+Swan (animal)
+    by darwinmuseum.ru
+    https://sketchfab.com/3d-models/b856c4f123694de3814645223fa3147a
+Owl (animal)
+    by Innovation Studio
+    https://sketchfab.com/3d-models/19c989a6681145bc999c332699eb852e
+Pigeon (animal)
+    by Jobologna
+    https://sketchfab.com/3d-models/7b728da935a34c3c979a91e6b1c70a31
+Buzzard (animal)
+    by OscarWW
+    https://sketchfab.com/3d-models/ae252eac5e2e4299be268aa0b320cd8a
+Mallard, Goose (animal)
+    by ryanbair
+    https://sketchfab.com/3d-models/dac4865000874fa3804d7ddde5a7375f
+
+
+3. People: MIT licence
+----------------------
+Microsoft Rocketbox Avatar Library, https://github.com/microsoft/Microsoft-Rocketbox
+The licence text is in LICENSE-Rocketbox.txt.
+
+
+4. Free of conditions (CC0)
+---------------------------
+Blender Studio human base meshes; Poly Haven (trees, ground, walls, skies, plants, rocks);
+engine recordings from Freesound: 181161 and 148868 by martian, 210532 by Sclolex, 202809 by bone666138, 274962 by rsn267.
+
+
+5. Fonts
+--------
+Barlow Condensed, SIL Open Font License 1.1. The licence text is in OFL-BarlowCondensed.txt.
+Roboto Mono by The Roboto Mono Project Authors, Apache License 2.0. The licence text is in LICENSE-RobotoMono.txt.
+
+
+6. Engine
+---------
+Made with Unity. Unity is a trademark of Unity Technologies.
+
+
+Online play and your privacy
+----------------------------
+Rooms run through Unity Relay. Players see only the name you type in, your bike, your gear and where you ride -
+never your internet (IP) address. Unity's server needs the address to pass on the data; Unity keeps it for up to 30 days.
+The game signs in without any account and stores no identity. Without a room the game makes no connection of its own.
+
+
+Are you the author of one of these works and something is wrong or missing? Please ask for it to be corrected or removed.
