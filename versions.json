@@ -1,56 +1,65 @@
 {
   "launcher": {
     "version": "1.2.0",
-    "url": "https://github.com/vemizzzz/dont-stop/releases/download/launcher/DONT-STOP-Launcher.exe",
-    "sha256": "56855220272e4805d2b1d0e118f875eea24bec829d7740cd84e5988196e14f3c"
+    "url": "https://github.com/vemizzzz/dont-stop/releases/download/launcher/DONT-STOP-Launcher-1.2.0.exe",
+    "sha256": "8252c2214241ab7315121f90eaaad8024e79756f447415c284ce4672ff2b2c87"
   },
   "versions": [
     {
-      "version": "1.1",
-      "date": "2026-12-24",
-      "title": "Ride with friends",
+      "version": "1.2",
+      "date": "2026-12-26",
+      "title": "Five new maps",
       "notes": [
-        "Open a room, send the code, ride together with up to 7 friends",
-        "Headlight with a real low beam and a high beam that reaches far",
-        "Grass, wheat and rapeseed grow in smoothly",
-        "Needs Windows 10 or 11 and a graphics card with DirectX 12"
+        "Los Angeles, Arizona, a mountain pass, a race track and a drag strip",
+        "New body camera look, light and menu, with music",
+        "New engine sounds, tyres and clothes, and a phone holder for every bike",
+        "Hide any part of the screen; blur your speed, number plate and face",
+        "Fresh from the workshop: please report what does not work"
       ],
-      "size": 2633495956,
-      "installed": 3275327474,
-      "table": "065a4120b6c0899f367e1da63ec54ae1502d1228c57fbb1ec0266509aa903950",
+      "size": 3117320070,
+      "installed": 3931132143,
+      "table": "26e6f603598ce1047f0cb9ce0c14afae17b1a186610449614d3bc4c814912186",
       "page": null,
       "parts": [
         {
-          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part1",
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.2/DONT-STOP-1.2.part1",
           "size": 346030080
         },
         {
-          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part2",
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.2/DONT-STOP-1.2.part2",
           "size": 346030080
         },
         {
-          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part3",
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.2/DONT-STOP-1.2.part3",
           "size": 346030080
         },
         {
-          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part4",
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.2/DONT-STOP-1.2.part4",
           "size": 346030080
         },
         {
-          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part5",
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.2/DONT-STOP-1.2.part5",
           "size": 346030080
         },
         {
-          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part6",
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.2/DONT-STOP-1.2.part6",
           "size": 346030080
         },
         {
-          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part7",
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.2/DONT-STOP-1.2.part7",
           "size": 346030080
         },
         {
-          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.1/DONT-STOP-1.1.part8",
-          "size": 211285396
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.2/DONT-STOP-1.2.part8",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.2/DONT-STOP-1.2.part9",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.2/DONT-STOP-1.2.part10",
+          "size": 3049350
         }
       ]
     }
