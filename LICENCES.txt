@@ -1,4 +1,4 @@
-DON'T STOP - licences and credits
+﻿DON'T STOP - licences and credits
 =================================
 
 This is a free fan project. It is not for sale, carries no advertising and has no link to any vehicle maker.
@@ -12,7 +12,7 @@ package may be passed on only free of charge, with this file, and must not be so
 --------------------------------------------------
 Licence: https://creativecommons.org/licenses/by-nc-sa/4.0/ (name the author, no commercial use, share changes alike)
 
-Isar S 1000
+Isar RS Four
     based on "BMW S1000 RR" by VTX (Sketchfab: VTX_car)
     https://sketchfab.com/3d-models/bmw-s1000-rr-1873aed292d6465694119bd81860a0c2
 
@@ -32,7 +32,7 @@ Changes: reduced, split into moving parts, repainted, logos and lettering remove
 Kagero K 1000 (bike)
     by Jonrss
     https://sketchfab.com/3d-models/73eebe213a3043d1a1eb277c8ce05b5f
-Borgo 1098 (bike), presumably from "2008 Ducati 1098R"
+Borgo Bicorsa (bike), presumably from "2008 Ducati 1098R"
     by brainlesszombie5
     https://sketchfab.com/3d-models/none-41b7b593d8444730b1256660a236cb3d
 Norrsken SM (bike)
