@@ -1,0 +1,36 @@
+{
+  "news": [
+    {
+      "id": "2026-12-31-silvester",
+      "date": "2026-12-31",
+      "kind": "UPDATE 1.3",
+      "title": "The Silvester edition",
+      "pictures": [
+        "news/13-shop.jpg",
+        "news/13-starter.jpg",
+        "news/13-pass.jpg",
+        "news/13-midnight.jpg"
+      ],
+      "text": [
+        "The year ends on two wheels. Until 7 January the whole game wears gold, counts down to midnight and sets off fireworks over every map.",
+        "LIMITED SHIRTS",
+        "- Four Silvester shirts, 100 pieces of each for the whole world. The shop shows how many are left, for everybody at the same time. When they are gone, they are gone.",
+        "- You pay with the money you earn by riding. The game stays free, there is nothing to buy with real money.",
+        "NEW",
+        "- Pick one of three starter bikes and work your way up. Every bike can be bought.",
+        "- A shop for clothes and bikes, and a rider pass that fills up while you ride.",
+        "- A crash is now short: black screen, a word about what went wrong, and you are back on the road.",
+        "- You mount your phone before you set off and take it with you when you get off. The electric supermoto has its own screen.",
+        "- New engine sounds, cut from recordings of real motorcycles. Inline four, crossplane four, triple, V-twin, single and two-stroke each have their own beat.",
+        "- Wheelies follow weight, power and clutch, and handling is realistic from the start. The camera leans, dips and shifts with your body.",
+        "- Talk to riders near you: hold K to speak, press Enter to write. You can mute anybody and switch both off.",
+        "- Thicker forests, and green walls of trees along the motorways.",
+        "- The body camera shows natural colours and no longer drowns the shadows. The sky has high clouds and a violet evening, and Dusk is a new time of day.",
+        "- Riders walk and run with recorded steps of real people, and have a slimmer build.",
+        "- Fixed: shirts and shoes that looked torn at high speed, and headlamp light with a ragged edge. Medium and Low profit most.",
+        "THE LAUNCHER",
+        "- This news page, a page for mods, and updates that install themselves."
+      ]
+    }
+  ]
+}
