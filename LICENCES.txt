@@ -1,4 +1,4 @@
-﻿DON'T STOP - licences and credits
+DON'T STOP - licences and credits
 =================================
 
 This is a free fan project. It is not for sale, carries no advertising and has no link to any vehicle maker.
@@ -250,7 +250,8 @@ The licence text is in LICENSE-Rocketbox.txt.
 4. Free of conditions (CC0)
 ---------------------------
 Blender Studio human base meshes; Poly Haven (trees, ground, walls, skies, plants, rocks);
-engine recordings from Freesound: 181161 and 148868 by martian, 210532 by Sclolex, 202809 by bone666138, 274962 by rsn267.
+engine recordings from Freesound: 428191 by Hurry_Joe33, 211668 by Sclolex, 49326 by Heigh-hoo, 361407 by richwise, 675214 by craigsmith,
+202809 by bone666138, 274962 by rsn267.
 
 
 5. Fonts
@@ -268,7 +269,9 @@ Online play and your privacy
 ----------------------------
 Rooms run through Unity Relay. Players see only the name you type in, your bike, your gear and where you ride -
 never your internet (IP) address. Unity's server needs the address to pass on the data; Unity keeps it for up to 30 days.
-The game signs in without any account and stores no identity. Without a room the game makes no connection of its own.
+The game signs in without any account and stores no identity. Without a room the game makes one connection of its own: the shop asks a server of Unity how many limited shirts are left,
+with a random visitor number and no name. Voice is sent while you hold the talk key (or all the time you
+speak, if you choose the open microphone in the settings), only to riders of your room near you, and is never stored.
 
 
 Are you the author of one of these works and something is wrong or missing? Please ask for it to be corrected or removed.
