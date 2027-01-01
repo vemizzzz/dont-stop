@@ -240,6 +240,18 @@ Mallard, Goose (animal)
     by ryanbair
     https://sketchfab.com/3d-models/dac4865000874fa3804d7ddde5a7375f
 
+The ten new bikes of version 1.4 are built from bikes named in this file:
+    Suiren GX 1000: based on the Tenrai 600 RR, by 3d.tech
+    Suiren H 1340: based on the Tenrai 600 RR, by 3d.tech
+    Kagero K-10 R: based on the Kagero K-6 R, by valvetin
+    Borgo V4: based on the Raijin RZ-10, by Noah
+    Raijin MZ-07: based on the Kestrel N-9, by Jamie Hamel-Smith
+    Raijin Tundra 700: based on the Kestrel N-9 (front end) and own parts, by Jamie Hamel-Smith
+    Nordkamm SM 690: based on the Nordkamm EX 450, wheels and fork of the Norrsken SM, by Motocross 3D; Hari Yojuta
+    Kagero KX 500: based on the Nordkamm 125 MX, by moto man 135
+    Oldfield Cafe 900: based on the Oldfield 750, by james_phan
+    Oldfield Breaker: based on the Oldfield 750, by james_phan
+
 
 3. People: MIT licence
 ----------------------
