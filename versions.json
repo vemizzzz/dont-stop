@@ -2,9 +2,72 @@
   "launcher": {
     "version": "1.3.0",
     "url": "https://github.com/vemizzzz/dont-stop/releases/download/launcher/DONT-STOP-Launcher-1.3.0.exe",
-    "sha256": "189e4c83cb5bfc969a1fd9296f1f9a7934f8ef6cb98fd2e0f13fc224e4bfac05"
+    "sha256": "88667fd387ab567b7bac2ddbe0a5086bb2185434c402fede066554f6cad5d995"
   },
   "versions": [
+    {
+      "version": "1.4",
+      "date": "2027-01-01",
+      "title": "The big overhaul",
+      "notes": [
+        "Much faster on every map, and automatic quality that holds the speed",
+        "Everybody in a room sees the same cars, people, animals, police and accidents (all need 1.4)",
+        "Ten new motorcycles, 28 in all",
+        "Wheelies, tyres and weight are simulated, different for every bike",
+        "New engine, starter, drive and crash sounds",
+        "Police drive around houses and obstacles instead of through them",
+        "One phone, in the pocket, in the holder or in the hand",
+        "New menu, shop and rider pass",
+        "Clothes that fit, riders that breathe and shift their weight",
+        "New colours and light"
+      ],
+      "size": 3443815922,
+      "installed": 4348820072,
+      "table": "8c13bf302fc3d048bfec1541929594c0689110ea7051855a735411bfed413e2d",
+      "page": null,
+      "parts": [
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4/DONT-STOP-1.4.part1",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4/DONT-STOP-1.4.part2",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4/DONT-STOP-1.4.part3",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4/DONT-STOP-1.4.part4",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4/DONT-STOP-1.4.part5",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4/DONT-STOP-1.4.part6",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4/DONT-STOP-1.4.part7",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4/DONT-STOP-1.4.part8",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4/DONT-STOP-1.4.part9",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4/DONT-STOP-1.4.part10",
+          "size": 329545202
+        }
+      ]
+    },
     {
       "version": "1.3",
       "date": "2026-12-31",
