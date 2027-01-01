@@ -1,6 +1,6 @@
 # DON'T STOP
 
-A free motorcycle game for Windows: 18 motorcycles, seen from the rider's own eyes. German country roads and motorways, five American places from the mountain pass to the drag strip, and up to seven friends beside you.
+A free motorcycle game for Windows: 28 motorcycles, seen from the rider's own eyes. German country roads and motorways, five American places from the mountain pass to the drag strip, and up to seven friends beside you.
 
 **[Website with pictures, all maps and motorcycles](https://vemizzzz.github.io/dont-stop/)**
 
