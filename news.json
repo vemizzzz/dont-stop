@@ -1,6 +1,38 @@
 {
   "news": [
     {
+      "id": "2027-01-01-overhaul",
+      "date": "2027-01-01",
+      "kind": "UPDATE 1.4",
+      "title": "The big overhaul",
+      "pictures": [
+        "news/14-bikes.jpg",
+        "news/14-shop.jpg",
+        "news/14-town.jpg",
+        "news/14-pass.jpg"
+      ],
+      "text": [
+        "Almost everything under the bodywork is new: speed, riding, sound, police, the world you share with your friends, and the menu around it.",
+        "SPEED",
+        "- Version 1.3 ran at about 6 pictures a second on the highest level, far too little. On the same computer it is now about 30. \"Automatic quality\" in the settings holds the speed for you.",
+        "TOGETHER",
+        "- Everybody in a room now sees the same cars, people, animals, police, traffic lights and accidents. All of you need version 1.4.",
+        "MOTORCYCLES",
+        "- Ten new ones, 28 in all: Suiren GX 1000 and H 1340, Kagero K-10 R and KX 500, Borgo V4 Corsa, Raijin MZ-07 and Tundra 700, Nordkamm SM 690, Oldfield Cafe 900 and Breaker.",
+        "- Wheelies come from torque, clutch and your weight, and every bike does them differently. A parked bike no longer creeps down a slope.",
+        "- New sounds: starter motor or kick starter, idle, pull, overrun, chain, tyres and wind. Crashes sound like metal, plastic and glass.",
+        "WORLD",
+        "- Police cars drive around houses and obstacles, brake, and find their way when they are stuck.",
+        "- New colours and light, rooms behind the windows at night, softer evenings.",
+        "YOUR THINGS",
+        "- There is one phone now. It is in your pocket, in its holder or in your hand, and the hand really takes it out.",
+        "- New menu with a shop, things of the day and a rider pass that shows every step.",
+        "- All clothes are cut anew and fit, standing and riding.",
+        "KNOWN",
+        "- Police cars still touch parked cars now and then. Please report what you find on GitHub."
+      ]
+    },
+    {
       "id": "2026-12-31-silvester",
       "date": "2026-12-31",
       "kind": "UPDATE 1.3",
