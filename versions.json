@@ -2,9 +2,70 @@
   "launcher": {
     "version": "1.3.0",
     "url": "https://github.com/vemizzzz/dont-stop/releases/download/launcher/DONT-STOP-Launcher-1.3.0.exe",
-    "sha256": "88667fd387ab567b7bac2ddbe0a5086bb2185434c402fede066554f6cad5d995"
+    "sha256": "582233f8d4aef914746cdb68b845515d45761029424fa66c83b95c2bb2b9fdab"
   },
   "versions": [
+    {
+      "version": "1.4.1",
+      "date": "2027-01-02",
+      "title": "Crazy crashes",
+      "notes": [
+        "Crazy crashes: no black picture, you fly, the bike tumbles. A mod for everybody, switch it in the settings under \"Mods\"",
+        "Your friends move like people: hands, phone, getting on and off, flying, standing up (all need 1.4.1)",
+        "Wheelies work again on all 28 bikes",
+        "Looking back in first person shows your helmet, your shoulders and the road behind you",
+        "A standing bike no longer trembles with turned bars, worst on the Norrsken SM",
+        "The workshop opens the bike parts when you come from your bike",
+        "The game no longer closes when you leave a ride while moving the mouse",
+        "The graphics level fits your computer from the first start"
+      ],
+      "size": 3443824247,
+      "installed": 4348898932,
+      "table": "73ad02bad706f02327e75bade5d2bf94d7c503604fae88de037cf6c53f5e6931",
+      "page": null,
+      "parts": [
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4.1/DONT-STOP-1.4.1.part1",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4.1/DONT-STOP-1.4.1.part2",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4.1/DONT-STOP-1.4.1.part3",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4.1/DONT-STOP-1.4.1.part4",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4.1/DONT-STOP-1.4.1.part5",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4.1/DONT-STOP-1.4.1.part6",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4.1/DONT-STOP-1.4.1.part7",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4.1/DONT-STOP-1.4.1.part8",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4.1/DONT-STOP-1.4.1.part9",
+          "size": 346030080
+        },
+        {
+          "url": "https://github.com/vemizzzz/dont-stop/releases/download/v1.4.1/DONT-STOP-1.4.1.part10",
+          "size": 329553527
+        }
+      ]
+    },
     {
       "version": "1.4",
       "date": "2027-01-01",
