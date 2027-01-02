@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "id": "2027-01-02-crazy-crashes",
+      "date": "2027-01-02",
+      "kind": "UPDATE 1.4.1",
+      "title": "Crazy crashes",
+      "pictures": [
+        "news/141-fly.jpg",
+        "news/141-back.jpg"
+      ],
+      "text": [
+        "The flying is back, your friends move like people, and a lot of what you reported is repaired.",
+        "CRAZY CRASHES",
+        "- A mod that everybody has: no black picture after a crash, you fly, the bike tumbles. The reset key puts you back on the road. Switch it off and on at any time in the settings, page \"Mods\".",
+        "TOGETHER",
+        "- You see what your friends do: looking around, hands, phone, visor, getting on and off, walking, flying, lying there and lifting the bike.",
+        "- Everybody in a room needs version 1.4.1.",
+        "RIDING",
+        "- Wheelies work again on all 28 bikes: lean back and open the throttle.",
+        "- Look back in first person and you see your helmet, your shoulders and the road behind you.",
+        "- A standing bike no longer trembles when the bars are turned. That was worst on the Norrsken SM.",
+        "- The workshop opens the bike parts when you come from your bike.",
+        "REPAIRED",
+        "- The game could close when you left a ride or opened the pause menu while moving the mouse.",
+        "- At the first start the game picks the graphics level that fits your computer. You can change it as before."
+      ]
+    },
+    {
       "id": "2027-01-01-overhaul",
       "date": "2027-01-01",
       "kind": "UPDATE 1.4",
